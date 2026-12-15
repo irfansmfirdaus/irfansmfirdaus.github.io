@@ -1,9 +1,20 @@
 ---
 layout: page
 title: Climate Change Monitor
-description: 
+description: Surface air temperature over Indonesia relative to the 1991–2020 baseline.
 img: assets/img/change.png
-importance: 2
+importance: 1
+kind: monitor
+source: # data source shown on the card, e.g. ERA5
+latency: ~7-day latency
+cadence: weekly
+data_file: update_climamonitor
+summary: Temperature change across Indonesia and for each provincial capital, relative to the 1991–2020 climatology.
+series:
+  - label: Temperature change
+    prefix: /assets/img/clima_monitor/change_temperature_
+  - label: Provincial capitals
+    prefix: /assets/img/clima_monitor/temperature_capitals_
 ---
 
 This page monitors surface air temperature across Indonesia and provides changes in temperature for provincial capitals relative to the 1991–2020 climatological baseline.
