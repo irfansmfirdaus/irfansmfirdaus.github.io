@@ -69,17 +69,17 @@ ninja.data = [{
               window.location.href = "/projects/1_ocean_warming/";
             },},{id: "projects-indonesia-tornado-map-and-database",
           title: 'Indonesia Tornado Map and Database',
-          description: "",
+          description: "Tornado reports across Indonesia, mapped.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_tornado_map/";
             },},{id: "projects-climate-change-monitor",
           title: 'Climate Change Monitor',
-          description: "",
+          description: "Surface air temperature over Indonesia relative to the 1991–2020 baseline.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_climamonitor/";
             },},{id: "projects-tigge-monitor",
           title: 'TIGGE Monitor',
-          description: "",
+          description: "Daily precipitation forecast from a KMA, JMA, UKMO and NCEP multi-model ensemble.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_tiggemonitor/";
             },},{
